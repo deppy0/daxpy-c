@@ -1,3 +1,9 @@
+# daxpy-c: Comparison of a C and an Assembly kernel performing a DAXPY function
+LBYARCH S30G
+
+Members:
+* LAGUERTA, Kurt Anjo Azucena
+
 # Performance Comparison & Analysis
 
 ## Methodology
