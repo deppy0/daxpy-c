@@ -70,4 +70,4 @@ Release - $n=2^{26}$
 
 ### Demo Video
 
-* [Link](https://drive.google.com/drive/folders/1JZZlhEbpwJxrt7kglgF5mChiGhdjmZZT?usp=sharing)
+* [Link](https://drive.google.com/file/d/1ae3SQ94Wdr_P2fyy6YsvXBjbSZWWPVb6/view?usp=drive_link)
